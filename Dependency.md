@@ -1,4 +1,4 @@
-本專案相依性共有4部份，分別為NodeJS、Yarn、Python、MySQL
+本專案相依性共有5部份，分別為NodeJS、Yarn、Python、MySQL、JS library
 
 ## NodeJS
 
@@ -33,3 +33,9 @@
 ## MySQL
 
 - MySQL 5.7以上
+
+## JS library
+- JQuery
+- JQuery UI
+- Plotly
+- bootstrap
