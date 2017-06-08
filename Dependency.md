@@ -1,4 +1,4 @@
-本專案相依性共有3部份，分別為NodeJS、Python、MySQL
+本專案相依性共有4部份，分別為NodeJS、Yarn、Python、MySQL
 
 ## NodeJS
 
