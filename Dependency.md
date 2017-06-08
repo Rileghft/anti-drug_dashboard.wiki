@@ -16,6 +16,10 @@
 - path
 - mysql
 
+## Yarn(選用)
+
+- [yarn](https://yarnpkg.com/zh-Hans/docs/install)
+
 ## Python
 
 - Python 3
